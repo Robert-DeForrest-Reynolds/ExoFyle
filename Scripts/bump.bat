@@ -16,10 +16,13 @@ if "%~1"=="" (
 ) else (
     if "%~1"=="major" (
         set /a MAJOR+=1
+        set /a BUILD=0
     ) else if "%~1"=="minor" (
         set /a MINOR+=1
+        set /a BUILD=0
     ) else if "%~1"=="patch" (
         set /a PATCH+=1
+        set /a BUILD=0
     ) else (
         ECHO Wrongful symbol.
         exit /b 1

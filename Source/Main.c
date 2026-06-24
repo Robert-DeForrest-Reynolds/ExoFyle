@@ -1,4 +1,6 @@
 #include <stdio.h>
+#include <string.h>
+#include <stdlib.h>
 #include "raylib.h"
 
 #ifndef _VERSION
@@ -7,6 +9,8 @@
 
 
 const char VERSION[] = _VERSION;
+const char raw_title[] = "ExoFyle";
+const char spaced_title[] = "ExoFyle ";
 
 const int screen_width = 800;
 const int screen_height = 600;
@@ -18,10 +22,29 @@ void Draw_Frame(){
 }
 
 
+char *Setup_Window_Title(){
+    char *title = malloc(strlen(spaced_title) + strlen(VERSION) + 1);
+    if (!title) return NULL;
+
+    size_t pos = 0;
+    memcpy(title + pos, spaced_title, strlen(spaced_title));
+    pos += strlen(spaced_title);
+    memcpy(title + pos, VERSION, strlen(VERSION));
+    pos += strlen(VERSION);
+
+    title[pos] = '\0';
+
+    return title;
+}
+
+
 int main(){
-    printf("ExoFyle - %s\n~ Love, life, and meaning. ~", VERSION);
-    
-    InitWindow(screen_width, screen_height, "ExoFyle - %s");
+    printf("%s - %s\n~ Love, life, and meaning. ~", raw_title, VERSION);
+
+    char *title = Setup_Window_Title();
+    if (!title) return 1;
+
+    InitWindow(screen_width, screen_height, title);
 
     SetTargetFPS(60);
 
