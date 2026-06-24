@@ -1,4 +1,4 @@
-VERSION:=0.0.0.34
+VERSION:=0.0.0.35
 ExoFyle: Main.c
 	../Builds/ExoFyle.exe
 Main.c:
