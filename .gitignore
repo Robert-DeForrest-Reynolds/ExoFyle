@@ -1,3 +1,2 @@
-msys64
-*.exe
 w64devkit/
+Builds/
