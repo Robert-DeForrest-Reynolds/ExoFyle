@@ -16,8 +16,24 @@ const int screen_width = 800;
 const int screen_height = 600;
 
 
+void Draw_UI_Box(int x, int y, int width, int height, int roundness){
+    Rectangle rect = { x, y, width, height };
+    DrawRectangleRoundedLines(rect, .2, 1, BLUE);
+}
+
+
+void Draw_FileSystem(){
+    // Maybe should launch after pre-processing a config file
+    // that contains the "Work" folder that ExoFyle "roots from".
+
+    // Draw Bounding Box
+    Draw_UI_Box(50, 50, 200, 200, 1);
+}
+
+
 void Draw_Frame(){
     BeginDrawing();
+    Draw_FileSystem();
     EndDrawing();
 }
 

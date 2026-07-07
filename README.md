@@ -1,3 +1,5 @@
+Suggest turning off SmartApp Control when using w64devkit.
+
 ExoFyle == "operating from outside the file"
 
 

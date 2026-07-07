@@ -9,4 +9,5 @@ set "PATH=%W64DEVKIT_PATH%\bin;%PATH%"
 ECHO %CD%
 cd Scripts
 make
+..\Builds\ExoFyle.exe
 endlocal
