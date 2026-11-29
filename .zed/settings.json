@@ -1,0 +1,35 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "soft_wrap": "editor_width",
+  "lsp": {
+    "clangd": {
+      "binary": {
+        "arguments": ["--query-driver=**/w64devkit/bin/*"]
+      }
+    },
+    "ruff": {
+      "initialization_options": {
+        "settings": {
+          "lint": {
+            "ignore": ["FLY002", "I001", "N999"]
+          }
+        }
+      }
+    }
+  },
+  "terminal": {
+    "shell": {
+      "program": "cmd.exe"
+    },
+    "detect_venv": "off"
+  },
+  "show_wrap_guides": false,
+  "disable_ai": true,
+}
