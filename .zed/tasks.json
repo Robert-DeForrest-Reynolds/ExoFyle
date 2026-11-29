@@ -4,6 +4,6 @@
     "command": "${ZED_WORKTREE_ROOT}\\.venv\\Scripts\\python.exe",
     "args": ["-B", "run.pyw"],
     "cwd": "$ZED_WORKTREE_ROOT",
-    "reveal": "never"
+    "reveal": "always"
   }
 ]
