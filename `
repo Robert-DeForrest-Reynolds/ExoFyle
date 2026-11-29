@@ -1,5 +1,0 @@
-@REM Run this script using `cmd<``
-@REM The extra newline as the end of the file is required
-@ECHO off
-call Scripts\bump_build
-
